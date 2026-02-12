@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-12T21:43:56 IST" name="Default suite" finished-at="2026-02-12T21:44:40 IST" duration-ms="43359">
+    <groups>
+    </groups>
+    <test started-at="2026-02-12T21:43:56 IST" name="Default test" finished-at="2026-02-12T21:44:40 IST" duration-ms="43359">
+      <class name="testpckg.TataCliqTest">
+        <test-method is-config="true" signature="ExtentReports()[pri:0, instance:testpckg.TataCliqTest@185a6e9]" started-at="2026-02-12T21:43:56 IST" name="ExtentReports" finished-at="2026-02-12T21:43:57 IST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ExtentReports -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpckg.TataCliqTest@185a6e9]" started-at="2026-02-12T21:43:57 IST" name="setUp" finished-at="2026-02-12T21:44:08 IST" duration-ms="11503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startTest(java.lang.reflect.Method)[pri:0, instance:testpckg.TataCliqTest@185a6e9]" started-at="2026-02-12T21:44:08 IST" name="startTest" finished-at="2026-02-12T21:44:08 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpckg.TataCliqTest.Shop() throws java.io.IOException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method signature="Shop()[pri:0, instance:testpckg.TataCliqTest@185a6e9]" started-at="2026-02-12T21:44:08 IST" name="Shop" finished-at="2026-02-12T21:44:39 IST" duration-ms="30675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Shop -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:testpckg.TataCliqTest@185a6e9]" started-at="2026-02-12T21:44:39 IST" name="browserClose" finished-at="2026-02-12T21:44:39 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Shop status=SUCCESS method=TataCliqTest.Shop()[pri:0, instance:testpckg.TataCliqTest@185a6e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpckg.TataCliqTest@185a6e9]" started-at="2026-02-12T21:44:39 IST" name="tearDown" finished-at="2026-02-12T21:44:40 IST" duration-ms="731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testpckg.TataCliqTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
